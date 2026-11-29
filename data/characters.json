@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:31:39Z",
+  "generatedAt": "2026-11-29T16:01:48Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -943,8 +943,34 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132164.jpg"
         }
       ],
-      "professions": [],
-      "secondaryProfessions": [],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 170,
+          "max": 225,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136247.jpg"
+        },
+        {
+          "name": "Skinning",
+          "skill": 225,
+          "max": 225,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
+        }
+      ],
+      "secondaryProfessions": [
+        {
+          "name": "Cooking",
+          "skill": 174,
+          "max": 225,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133971.jpg"
+        },
+        {
+          "name": "First Aid",
+          "skill": 1,
+          "max": 75,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
+        }
+      ],
       "honorableKills": 28,
       "pvpRank": 0,
       "stats": [
