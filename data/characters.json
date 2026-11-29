@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:01:48Z",
+  "generatedAt": "2026-11-29T14:31:36Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -399,7 +399,7 @@
       "professions": [
         {
           "name": "Skinning",
-          "skill": 263,
+          "skill": 264,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
         },
@@ -424,12 +424,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
         }
       ],
-      "honorableKills": 41,
+      "honorableKills": 43,
       "pvpRank": 0,
       "stats": [
         {
           "slug": "health",
-          "value": 2089
+          "value": 2179
         },
         {
           "slug": "rage",
@@ -437,23 +437,23 @@
         },
         {
           "slug": "strength",
-          "value": 179
+          "value": 180
         },
         {
           "slug": "intellect",
-          "value": 23
+          "value": 33
         },
         {
           "slug": "agility",
-          "value": 94
+          "value": 86
         },
         {
           "slug": "stamina",
-          "value": 162
+          "value": 171
         },
         {
           "slug": "critical-strike",
-          "value": 8.0452
+          "value": 6.4788
         },
         {
           "slug": "spirit",
@@ -483,7 +483,7 @@
         },
         {
           "slot": "Head",
-          "name": "Raging Berserker's Helm",
+          "name": "Icemetal Barbute",
           "quality": "rare"
         },
         {
@@ -503,8 +503,8 @@
         },
         {
           "slot": "Neck",
-          "name": "Thallium Choker of Agility",
-          "quality": "uncommon"
+          "name": "Abomination Chain",
+          "quality": "rare"
         },
         {
           "slot": "Ranged",
@@ -550,7 +550,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-11-29T02:44:57Z",
+      "lastUpdated": "2026-11-29T14:15:51Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
