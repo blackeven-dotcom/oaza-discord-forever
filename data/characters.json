@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:15:11Z",
+  "generatedAt": "2026-11-29T19:31:33Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -399,13 +399,13 @@
       "professions": [
         {
           "name": "Skinning",
-          "skill": 264,
+          "skill": 265,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
         },
         {
           "name": "Herbalism",
-          "skill": 212,
+          "skill": 215,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136246.jpg"
         }
@@ -419,17 +419,17 @@
         },
         {
           "name": "First Aid",
-          "skill": 225,
-          "max": 225,
+          "skill": 244,
+          "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
         }
       ],
-      "honorableKills": 43,
+      "honorableKills": 44,
       "pvpRank": 0,
       "stats": [
         {
           "slug": "health",
-          "value": 2179
+          "value": 2189
         },
         {
           "slug": "rage",
@@ -437,7 +437,7 @@
         },
         {
           "slug": "strength",
-          "value": 180
+          "value": 192
         },
         {
           "slug": "intellect",
@@ -445,15 +445,15 @@
         },
         {
           "slug": "agility",
-          "value": 86
+          "value": 78
         },
         {
           "slug": "stamina",
-          "value": 171
+          "value": 172
         },
         {
           "slug": "critical-strike",
-          "value": 6.4788
+          "value": 5.8724003
         },
         {
           "slug": "spirit",
@@ -528,7 +528,7 @@
         },
         {
           "slot": "Shoulders",
-          "name": "Knight's Pauldrons of the Beast",
+          "name": "Embossed Plate Pauldrons of the Bear",
           "quality": "uncommon"
         },
         {
@@ -543,14 +543,14 @@
         },
         {
           "slot": "Wrist",
-          "name": "Captain's Bracers of the Bandit",
+          "name": "Gothic Plate Vambraces of the Bear",
           "quality": "uncommon"
         }
       ],
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-11-29T14:15:51Z",
+      "lastUpdated": "2026-11-29T19:24:31Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
