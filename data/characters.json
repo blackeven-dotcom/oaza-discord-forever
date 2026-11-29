@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:01:49Z",
+  "generatedAt": "2026-11-29T11:31:35Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -63,8 +63,8 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
         }
       ],
-      "honorableKills": 26,
-      "pvpRank": 0,
+      "honorableKills": null,
+      "pvpRank": null,
       "stats": [
         {
           "slug": "health",
