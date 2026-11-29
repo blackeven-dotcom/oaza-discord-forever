@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:31:32Z",
+  "generatedAt": "2026-11-29T11:00:47Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -801,8 +801,8 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
         }
       ],
-      "honorableKills": null,
-      "pvpRank": null,
+      "honorableKills": 0,
+      "pvpRank": 0,
       "stats": [
         {
           "slug": "health",
@@ -1443,7 +1443,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/100/7315812-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/100/7315812-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg",
-      "lastUpdated": "2026-11-28T17:52:48Z",
+      "lastUpdated": "2026-11-29T10:33:33Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/zdzislaw-pirotechnik"
     },
