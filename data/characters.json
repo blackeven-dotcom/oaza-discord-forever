@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:18:02Z",
+  "generatedAt": "2026-12-01T12:31:39Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -760,12 +760,18 @@
       "gender": "male",
       "ruleset": "pvp",
       "region": "eu",
-      "spec": null,
-      "specPoints": null,
-      "specIcon": null,
+      "spec": "Retribution",
+      "specPoints": 16,
+      "specIcon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135873.jpg",
       "role": "melee",
-      "roleSource": "class",
-      "specs": [],
+      "roleSource": "spec",
+      "specs": [
+        {
+          "name": "Retribution",
+          "points": 16,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135873.jpg"
+        }
+      ],
       "professions": [
         {
           "name": "Mining",
