@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:31:39Z",
+  "generatedAt": "2026-12-01T22:01:49Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -429,12 +429,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
         }
       ],
-      "honorableKills": 44,
+      "honorableKills": 45,
       "pvpRank": 0,
       "stats": [
         {
           "slug": "health",
-          "value": 2295
+          "value": 3075
         },
         {
           "slug": "rage",
@@ -458,7 +458,7 @@
         },
         {
           "slug": "critical-strike",
-          "value": 7.6324997
+          "value": 7.7124996
         },
         {
           "slug": "spirit",
@@ -555,7 +555,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-12-01T15:39:51Z",
+      "lastUpdated": "2026-12-01T21:56Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
