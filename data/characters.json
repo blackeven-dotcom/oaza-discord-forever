@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:31:41Z",
+  "generatedAt": "2026-12-02T22:01:49Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -1549,83 +1549,7 @@
           "value": 78
         }
       ],
-      "gear": [
-        {
-          "slot": "Back",
-          "name": "Watcher's Cape of the Tiger",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Chest",
-          "name": "Dreamer's Chestguard",
-          "quality": "rare"
-        },
-        {
-          "slot": "Feet",
-          "name": "Footpads of the Fang",
-          "quality": "rare"
-        },
-        {
-          "slot": "Hands",
-          "name": "Heat Resistant Mitts",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Head",
-          "name": "Geomancer Headdress",
-          "quality": "rare"
-        },
-        {
-          "slot": "Ring 1",
-          "name": "Band of the Fist",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Legs",
-          "name": "Dark Ritual Leggings",
-          "quality": "rare"
-        },
-        {
-          "slot": "Neck",
-          "name": "Cerulean Talisman of the Falcon",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Ranged",
-          "name": "Totem of Charged Flames",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Ring 2",
-          "name": "Snake Hoop",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Shirt",
-          "name": "Primitive Mantle",
-          "quality": "common"
-        },
-        {
-          "slot": "Shoulders",
-          "name": "Wrangler's Mantle of the Tiger",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Waist",
-          "name": "Moss Cinch",
-          "quality": "rare"
-        },
-        {
-          "slot": "Main Hand",
-          "name": "Twilight Maul",
-          "quality": "rare"
-        },
-        {
-          "slot": "Wrist",
-          "name": "Ratchet Wristwraps",
-          "quality": "uncommon"
-        }
-      ],
+      "gear": [],
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/242/12103922-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/242/12103922-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
