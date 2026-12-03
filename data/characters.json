@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:02:04Z",
+  "generatedAt": "2026-12-03T14:32:01Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -1648,23 +1648,12 @@
       "gender": "male",
       "ruleset": "pvp",
       "region": "eu",
-      "spec": "Combat",
-      "specPoints": 10,
-      "specIcon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132090.jpg",
+      "spec": null,
+      "specPoints": null,
+      "specIcon": null,
       "role": "melee",
-      "roleSource": "spec",
-      "specs": [
-        {
-          "name": "Combat",
-          "points": 10,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132090.jpg"
-        },
-        {
-          "name": "Subtlety",
-          "points": 4,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132320.jpg"
-        }
-      ],
+      "roleSource": "class",
+      "specs": [],
       "professions": [
         {
           "name": "Mining",
