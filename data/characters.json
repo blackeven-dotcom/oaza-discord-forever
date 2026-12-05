@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:31:33Z",
+  "generatedAt": "2026-12-05T03:01:48Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -375,7 +375,7 @@
       "slug": "mogra-mokra",
       "leader": false,
       "ok": true,
-      "level": 44,
+      "level": 45,
       "ilvl": null,
       "class": "Warrior",
       "classSlug": "warrior",
@@ -397,20 +397,20 @@
         },
         {
           "name": "Fury",
-          "points": 4,
+          "points": 5,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132347.jpg"
         }
       ],
       "professions": [
         {
           "name": "Skinning",
-          "skill": 270,
+          "skill": 274,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
         },
         {
           "name": "Herbalism",
-          "skill": 221,
+          "skill": 223,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136246.jpg"
         }
@@ -424,17 +424,17 @@
         },
         {
           "name": "First Aid",
-          "skill": 269,
+          "skill": 288,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
         }
       ],
-      "honorableKills": 64,
+      "honorableKills": 78,
       "pvpRank": 0,
       "stats": [
         {
           "slug": "health",
-          "value": 3444
+          "value": 3514
         },
         {
           "slug": "rage",
@@ -442,27 +442,27 @@
         },
         {
           "slug": "strength",
-          "value": 188
+          "value": 197
         },
         {
           "slug": "intellect",
-          "value": 33
+          "value": 34
         },
         {
           "slug": "agility",
-          "value": 78
+          "value": 91
         },
         {
           "slug": "stamina",
-          "value": 195
+          "value": 197
         },
         {
           "slug": "critical-strike",
-          "value": 14.2132
+          "value": 15.951599
         },
         {
           "slug": "spirit",
-          "value": 44
+          "value": 40
         }
       ],
       "gear": [
@@ -493,7 +493,7 @@
         },
         {
           "slot": "Ring 1",
-          "name": "Band of the Fist",
+          "name": "Desert Ring of the Tiger",
           "quality": "uncommon"
         },
         {
@@ -518,7 +518,7 @@
         },
         {
           "slot": "Ring 2",
-          "name": "Tiger Band",
+          "name": "Topaz Ring of the Tiger",
           "quality": "uncommon"
         },
         {
@@ -555,7 +555,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-12-04T19:32:53Z",
+      "lastUpdated": "2026-12-05T02:53:43Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
