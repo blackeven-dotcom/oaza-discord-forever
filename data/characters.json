@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:01:42Z",
+  "generatedAt": "2026-12-05T21:31:40Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -404,7 +404,7 @@
       "professions": [
         {
           "name": "Skinning",
-          "skill": 276,
+          "skill": 277,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
         },
@@ -434,7 +434,7 @@
       "stats": [
         {
           "slug": "health",
-          "value": 3604
+          "value": 3514
         },
         {
           "slug": "rage",
@@ -442,27 +442,27 @@
         },
         {
           "slug": "strength",
-          "value": 189
+          "value": 197
         },
         {
           "slug": "intellect",
-          "value": 23
+          "value": 34
         },
         {
           "slug": "agility",
-          "value": 83
+          "value": 91
         },
         {
           "slug": "stamina",
-          "value": 203
+          "value": 197
         },
         {
           "slug": "critical-strike",
-          "value": 15.5708
+          "value": 16.1116
         },
         {
           "slug": "spirit",
-          "value": 29
+          "value": 40
         }
       ],
       "gear": [
@@ -518,8 +518,8 @@
         },
         {
           "slot": "Ring 2",
-          "name": "Bloodsport Band",
-          "quality": "rare"
+          "name": "Topaz Ring of the Tiger",
+          "quality": "uncommon"
         },
         {
           "slot": "Trinket 2",
@@ -555,7 +555,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-12-05T17:03:37Z",
+      "lastUpdated": "2026-12-05T21:16:40Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
