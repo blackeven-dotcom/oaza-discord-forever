@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:01:54Z",
+  "generatedAt": "2026-12-08T01:31:35Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -404,7 +404,7 @@
       "professions": [
         {
           "name": "Skinning",
-          "skill": 282,
+          "skill": 285,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
         },
@@ -424,17 +424,17 @@
         },
         {
           "name": "First Aid",
-          "skill": 299,
+          "skill": 300,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
         }
       ],
-      "honorableKills": 86,
+      "honorableKills": 88,
       "pvpRank": 0,
       "stats": [
         {
           "slug": "health",
-          "value": 4061
+          "value": 3836
         },
         {
           "slug": "rage",
@@ -442,7 +442,7 @@
         },
         {
           "slug": "strength",
-          "value": 187
+          "value": 185
         },
         {
           "slug": "intellect",
@@ -454,11 +454,11 @@
         },
         {
           "slug": "stamina",
-          "value": 224
+          "value": 209
         },
         {
           "slug": "critical-strike",
-          "value": 16.819698
+          "value": 11.819699
         },
         {
           "slug": "spirit",
@@ -543,7 +543,7 @@
         },
         {
           "slot": "Main Hand",
-          "name": "Whirlwind Axe",
+          "name": "Bigger Rock on Bigger Stick",
           "quality": "rare"
         },
         {
@@ -555,7 +555,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-12-07T21:15:31Z",
+      "lastUpdated": "2026-12-08T01:06:47Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
