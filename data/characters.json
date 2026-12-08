@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:01:57Z",
+  "generatedAt": "2026-12-08T14:27:46Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -1188,88 +1188,7 @@
           "value": 140
         }
       ],
-      "gear": [
-        {
-          "slot": "Back",
-          "name": "Windsong Drape",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Chest",
-          "name": "Civinad Robes",
-          "quality": "rare"
-        },
-        {
-          "slot": "Feet",
-          "name": "Rotmender's Treads",
-          "quality": "rare"
-        },
-        {
-          "slot": "Hands",
-          "name": "Gloves of Meditation",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Head",
-          "name": "Vital Headband of the Eagle",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Ring 1",
-          "name": "Solid Gold Band",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Trinket 1",
-          "name": "Satchel of Potions",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Legs",
-          "name": "Sage's Pants of the Elder",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Neck",
-          "name": "Glowing Eye of Mordresh",
-          "quality": "rare"
-        },
-        {
-          "slot": "Ranged",
-          "name": "Gravestone Scepter",
-          "quality": "rare"
-        },
-        {
-          "slot": "Ring 2",
-          "name": "Agamaggan's Clutch",
-          "quality": "rare"
-        },
-        {
-          "slot": "Shirt",
-          "name": "Neophyte's Shirt",
-          "quality": "common"
-        },
-        {
-          "slot": "Shoulders",
-          "name": "Ghostly Mantle",
-          "quality": "uncommon"
-        },
-        {
-          "slot": "Waist",
-          "name": "Tuskwrap Belt",
-          "quality": "rare"
-        },
-        {
-          "slot": "Main Hand",
-          "name": "Healer's Staff",
-          "quality": "rare"
-        },
-        {
-          "slot": "Wrist",
-          "name": "Crusty Cuffs",
-          "quality": "uncommon"
-        }
-      ],
+      "gear": [],
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/111/7172975-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/111/7172975-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_troll.jpg",
