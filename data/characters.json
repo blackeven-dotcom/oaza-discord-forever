@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:01:51Z",
+  "generatedAt": "2026-12-09T22:31:38Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -404,7 +404,7 @@
       "professions": [
         {
           "name": "Skinning",
-          "skill": 289,
+          "skill": 290,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
         },
@@ -429,7 +429,7 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
         }
       ],
-      "honorableKills": 90,
+      "honorableKills": 91,
       "pvpRank": 0,
       "stats": [
         {
@@ -458,7 +458,7 @@
         },
         {
           "slug": "critical-strike",
-          "value": 11.795
+          "value": 11.835
         },
         {
           "slug": "spirit",
@@ -555,7 +555,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-12-09T17:05:08Z",
+      "lastUpdated": "2026-12-09T22:15:02Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
