@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:01:55Z",
+  "generatedAt": "2026-12-10T22:31:38Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -375,7 +375,7 @@
       "slug": "mogra-mokra",
       "leader": false,
       "ok": true,
-      "level": 49,
+      "level": 50,
       "ilvl": null,
       "class": "Warrior",
       "classSlug": "warrior",
@@ -397,14 +397,14 @@
         },
         {
           "name": "Fury",
-          "points": 9,
+          "points": 10,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132347.jpg"
         }
       ],
       "professions": [
         {
           "name": "Skinning",
-          "skill": 291,
+          "skill": 293,
           "max": 300,
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134366.jpg"
         },
@@ -429,12 +429,12 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
         }
       ],
-      "honorableKills": 92,
+      "honorableKills": 94,
       "pvpRank": 0,
       "stats": [
         {
           "slug": "health",
-          "value": 2894
+          "value": 3994
         },
         {
           "slug": "rage",
@@ -442,27 +442,27 @@
         },
         {
           "slug": "strength",
-          "value": 112
+          "value": 189
         },
         {
           "slug": "intellect",
-          "value": 6
+          "value": 25
         },
         {
           "slug": "agility",
-          "value": 63
+          "value": 111
         },
         {
           "slug": "stamina",
-          "value": 143
+          "value": 213
         },
         {
           "slug": "critical-strike",
-          "value": 8.8975
+          "value": 11.571
         },
         {
           "slug": "spirit",
-          "value": 10
+          "value": 42
         }
       ],
       "gear": [
@@ -555,7 +555,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-12-09T23:17:25Z",
+      "lastUpdated": "2026-12-10T22:12:25Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
