@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:02:00Z",
+  "generatedAt": "2026-12-10T20:31:44Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -1304,8 +1304,34 @@
           "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135846.jpg"
         }
       ],
-      "professions": [],
-      "secondaryProfessions": [],
+      "professions": [
+        {
+          "name": "Tailoring",
+          "skill": 135,
+          "max": 225,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136249.jpg"
+        },
+        {
+          "name": "Enchanting",
+          "skill": 165,
+          "max": 225,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136244.jpg"
+        }
+      ],
+      "secondaryProfessions": [
+        {
+          "name": "Cooking",
+          "skill": 206,
+          "max": 225,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133971.jpg"
+        },
+        {
+          "name": "Fishing",
+          "skill": 145,
+          "max": 150,
+          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136245.jpg"
+        }
+      ],
       "honorableKills": 3,
       "pvpRank": 0,
       "stats": [
