@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:01:47Z",
+  "generatedAt": "2026-12-15T05:32:03Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -384,23 +384,12 @@
       "gender": "female",
       "ruleset": "pvp",
       "region": "eu",
-      "spec": "Arms",
-      "specPoints": 31,
-      "specIcon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132292.jpg",
+      "spec": null,
+      "specPoints": null,
+      "specIcon": null,
       "role": "melee",
-      "roleSource": "spec",
-      "specs": [
-        {
-          "name": "Arms",
-          "points": 31,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132292.jpg"
-        },
-        {
-          "name": "Fury",
-          "points": 10,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132347.jpg"
-        }
-      ],
+      "roleSource": "class",
+      "specs": [],
       "professions": [
         {
           "name": "Skinning",
