@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:31:37Z",
+  "generatedAt": "2026-12-16T21:01:53Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -1445,8 +1445,8 @@
           "quality": "uncommon"
         }
       ],
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/100/7315812-avatar.jpg",
-      "render": "https://render.worldofwarcraft.com/forever-eu/character/100/7315812-main-raw.png",
+      "avatar": null,
+      "render": null,
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_undead.jpg",
       "lastUpdated": "2026-11-29T10:33:33Z",
       "outdated": false,
