@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:02:05Z",
+  "generatedAt": "2026-12-18T14:31:40Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -434,7 +434,7 @@
       "stats": [
         {
           "slug": "health",
-          "value": 4361
+          "value": 4241
         },
         {
           "slug": "rage",
@@ -442,7 +442,7 @@
         },
         {
           "slug": "strength",
-          "value": 193
+          "value": 199
         },
         {
           "slug": "intellect",
@@ -450,15 +450,15 @@
         },
         {
           "slug": "agility",
-          "value": 141
+          "value": 136
         },
         {
           "slug": "stamina",
-          "value": 234
+          "value": 226
         },
         {
           "slug": "critical-strike",
-          "value": 18.2695
+          "value": 18.012
         },
         {
           "slug": "spirit",
@@ -473,8 +473,8 @@
         },
         {
           "slot": "Chest",
-          "name": "Carapace of Tuten'kash",
-          "quality": "rare"
+          "name": "Tyrant's Chestpiece",
+          "quality": "uncommon"
         },
         {
           "slot": "Feet",
@@ -555,7 +555,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-12-18T01:32:38Z",
+      "lastUpdated": "2026-12-18T14:28:01Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
