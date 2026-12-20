@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:32:01Z",
+  "generatedAt": "2026-12-20T17:01:53Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -434,7 +434,7 @@
       "stats": [
         {
           "slug": "health",
-          "value": 4400
+          "value": 4385
         },
         {
           "slug": "rage",
@@ -442,7 +442,7 @@
         },
         {
           "slug": "strength",
-          "value": 206
+          "value": 222
         },
         {
           "slug": "intellect",
@@ -450,15 +450,15 @@
         },
         {
           "slug": "agility",
-          "value": 137
+          "value": 127
         },
         {
           "slug": "stamina",
-          "value": 233
+          "value": 232
         },
         {
           "slug": "critical-strike",
-          "value": 17.9756
+          "value": 17.387598
         },
         {
           "slug": "spirit",
@@ -483,8 +483,8 @@
         },
         {
           "slot": "Hands",
-          "name": "Plated Fist of Hakoo",
-          "quality": "rare"
+          "name": "Imperial Plate Gauntlets",
+          "quality": "uncommon"
         },
         {
           "slot": "Head",
@@ -533,12 +533,12 @@
         },
         {
           "slot": "Shoulders",
-          "name": "Krol'dok Warplate Pauldrons",
-          "quality": "rare"
+          "name": "Imperial Plate Shoulders",
+          "quality": "uncommon"
         },
         {
           "slot": "Waist",
-          "name": "Overlord's Girdle of the Bear",
+          "name": "Imperial Plate Belt",
           "quality": "uncommon"
         },
         {
@@ -548,14 +548,14 @@
         },
         {
           "slot": "Wrist",
-          "name": "Emerald Vambraces of the Bear",
+          "name": "Imperial Plate Bracers",
           "quality": "uncommon"
         }
       ],
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/6942/188/2250684-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
-      "lastUpdated": "2026-12-20T15:58:04Z",
+      "lastUpdated": "2026-12-20T16:40:34Z",
       "outdated": false,
       "url": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mogra-mokra"
     },
