@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:01:59Z",
+  "generatedAt": "2026-12-24T13:31:50Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -208,18 +208,12 @@
       "gender": "male",
       "ruleset": "pvp",
       "region": "eu",
-      "spec": "Feral Combat",
-      "specPoints": 21,
-      "specIcon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132276.jpg",
-      "role": "melee",
-      "roleSource": "spec",
-      "specs": [
-        {
-          "name": "Feral Combat",
-          "points": 21,
-          "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132276.jpg"
-        }
-      ],
+      "spec": null,
+      "specPoints": null,
+      "specIcon": null,
+      "role": "range",
+      "roleSource": "class",
+      "specs": [],
       "professions": [
         {
           "name": "Leatherworking",
