@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:31:44Z",
+  "generatedAt": "2026-12-25T07:01:59Z",
   "source": "Blizzard Armory (World of Warcraft: Forever)",
   "characters": [
     {
@@ -99,7 +99,93 @@
           "value": 58
         }
       ],
-      "gear": [],
+      "gear": [
+        {
+          "slot": "Back",
+          "name": "Slayer's Cape",
+          "quality": "uncommon"
+        },
+        {
+          "slot": "Chest",
+          "name": "Mutant Scale Breastplate",
+          "quality": "rare"
+        },
+        {
+          "slot": "Feet",
+          "name": "Knight's Boots of the Champion",
+          "quality": "uncommon"
+        },
+        {
+          "slot": "Hands",
+          "name": "Grubbis Paws",
+          "quality": "rare"
+        },
+        {
+          "slot": "Head",
+          "name": "Sparkleshell Headwrap of the Monkey",
+          "quality": "uncommon"
+        },
+        {
+          "slot": "Ring 1",
+          "name": "Nogg's Gold Ring",
+          "quality": "rare"
+        },
+        {
+          "slot": "Trinket 1",
+          "name": "Satchel of Potions",
+          "quality": "uncommon"
+        },
+        {
+          "slot": "Legs",
+          "name": "Dual Reinforced Leggings",
+          "quality": "rare"
+        },
+        {
+          "slot": "Neck",
+          "name": "Abomination Chain",
+          "quality": "rare"
+        },
+        {
+          "slot": "Off Hand",
+          "name": "Marbled Buckler",
+          "quality": "rare"
+        },
+        {
+          "slot": "Ranged",
+          "name": "Nail Spitter",
+          "quality": "uncommon"
+        },
+        {
+          "slot": "Ring 2",
+          "name": "Seal of Sylvanas",
+          "quality": "rare"
+        },
+        {
+          "slot": "Shirt",
+          "name": "Deckhand's Shirt",
+          "quality": "common"
+        },
+        {
+          "slot": "Shoulders",
+          "name": "Battle Spaulders",
+          "quality": "rare"
+        },
+        {
+          "slot": "Waist",
+          "name": "Officer's Belt",
+          "quality": "rare"
+        },
+        {
+          "slot": "Main Hand",
+          "name": "Vanquisher's Sword",
+          "quality": "rare"
+        },
+        {
+          "slot": "Wrist",
+          "name": "Darkspear Armsplints",
+          "quality": "uncommon"
+        }
+      ],
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/147/7328659-avatar.jpg",
       "render": "https://render.worldofwarcraft.com/forever-eu/character/147/7328659-main-raw.png",
       "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
